@@ -1,0 +1,14 @@
+[Unit]
+Description=Wake Home Listener
+After=graphical-session.target pipewire.service pipewire-pulse.service
+Wants=pipewire.service pipewire-pulse.service
+
+[Service]
+Type=simple
+WorkingDirectory=%h/wake-home-listener
+ExecStart=%h/wake-home-listener/.venv/bin/python %h/wake-home-listener/listener.py
+Restart=always
+RestartSec=2
+
+[Install]
+WantedBy=default.target

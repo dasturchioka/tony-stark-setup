@@ -1,0 +1,19 @@
+{
+  "phrase": "Wake up, daddy's home",
+  "phrase_cooldown_ms": 12000,
+  "action_cooldown_ms": 15000,
+  "clap_window_ms": 900,
+  "clap_cooldown_ms": 12000,
+  "clap_peak_threshold": 12000,
+  "clap_rms_threshold": 1800,
+  "sample_rate": 16000,
+  "frame_ms": 50,
+  "device": "default",
+  "model_path": "/home/dasturchioka/wake-home-listener/model/vosk-model-small-en-us-0.15",
+  "url": "https://youtu.be/KPeT0jTcWGU",
+  "commands": [
+    ["/bin/brave", "https://youtu.be/KPeT0jTcWGU"],
+    ["/bin/ghostty"],
+    ["/bin/code"]
+  ]
+}
